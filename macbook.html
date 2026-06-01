@@ -1,0 +1,177 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I world</title>
+    <link rel="stylesheet" href="style.css">
+    <!--font---->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <h1>I World <i class="fa-brands fa-apple"></i></h1>
+       <div id="search-phone">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="search-phone"placeholder="Search...">
+    
+</div>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+             <a href="cart.html">
+    <i class="fa-solid fa-cart-shopping"></i> Cart
+</a>
+        </div>
+
+        <div class="toggle" onclick="showNav()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="side-nav">
+            <p style="text-align:right">
+                <i class="fa-solid fa-xmark" onclick="hideNav()"></i>
+            </p>
+
+            <div class="side-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                 <a href="cart.html">
+    <i class="fa-solid fa-cart-shopping"></i> Cart
+</a>
+
+            </div>
+
+        </div>
+    </nav>
+     <div class="overlay" onclick="hideNav()">
+        
+    </div>
+
+     <div class="searching">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search-ph" placeholder="Search...">
+
+        </div>
+
+
+    <div class="container" id="products">
+         <div class="lap-one" onclick="showDetail(this)">
+            <div class="mac-1">
+                <img src="mac-1.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+
+       <div class="lap-two" onclick="showDetail(this);">
+            <div class="mac-2">
+                <img src="mac-2.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Pro (128 GB)</h3>
+                    <h2>₹40,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+        <div class="lap-three" onclick="showDetail(this)">
+            <div class="mac-3">
+                <img src="mac-3.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+        <div class="lap-four">
+            <div class="mac-4" onclick="showDetail(this)">
+                <img src="mac-4.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+        <div class="lap-five" onclick="showDetail(this)">
+            <div class="mac-5" >
+                <img src="mac-5.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+        <div class="lap-six" onclick="showDetail(this)">
+            <div class="mac-6">
+                <img src="mac-6.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+        <div class="lap-seven" onclick="showDetail(this)">
+            <div class="mac-7">
+                <img src="mac-7.jpg" height="150px" width="150px">
+                <div class="details">
+                    <h3>MacBook Air (128 GB)</h3>
+                    <h2>₹30,900</h2>
+                    <p>white varient</p>
+                </div>
+            </div>
+        </div>
+    </div>
+      <div class="contact">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or inquiries, please feel free to contact us. You can reach us through the
+            following methods:</p>
+            <center>
+        <div class="call">
+            <table>
+                <tr>
+                    <td>
+                        <h3>Contact </h3>
+                    </td>
+                    <td>
+                        <h3>:</h3>
+                    </td>
+                    <td>
+                        <h3>+9898978989</h3>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <h3>Email </h3>
+                    </td>
+                    <td>
+                        <h3>:</h3>
+                    </td>
+                    <td>
+                        <h3>raja@gmail.com</h3>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        </center>
+    </div>
+
+ 
+
+   
+
+       <script src="products.js"></script>
+    <script src="detail.js"></script>
+    <script src="detail.js"></script>
+     <script src="index.js"></script>
+     <script src="search.js"></script>
+     <script src="productph.js"></script>
+</body>
